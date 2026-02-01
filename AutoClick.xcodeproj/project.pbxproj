@@ -1,0 +1,397 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AC0001 /* AutoClickApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1001; };
+		AC0002 /* ButtonTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1002; };
+		AC0003 /* MonitoringState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1003; };
+		AC0004 /* ScreenCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1004; };
+		AC0005 /* ImageMatchingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1005; };
+		AC0006 /* ClickService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1006; };
+		AC0007 /* MonitoringEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1007; };
+		AC0008 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1008; };
+		AC0009 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1009; };
+		AC0010 /* AppSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1010; };
+		AC0011 /* TemplateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1011; };
+		AC0012 /* TemplateCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1012; };
+		AC0013 /* Permissions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1013; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AC1000 /* AutoClick.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AutoClick.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC1001 /* AutoClickApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoClickApp.swift; sourceTree = "<group>"; };
+		AC1002 /* ButtonTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonTemplate.swift; sourceTree = "<group>"; };
+		AC1003 /* MonitoringState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringState.swift; sourceTree = "<group>"; };
+		AC1004 /* ScreenCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureService.swift; sourceTree = "<group>"; };
+		AC1005 /* ImageMatchingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageMatchingService.swift; sourceTree = "<group>"; };
+		AC1006 /* ClickService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickService.swift; sourceTree = "<group>"; };
+		AC1007 /* MonitoringEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringEngine.swift; sourceTree = "<group>"; };
+		AC1008 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		AC1009 /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		AC1010 /* AppSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSelectorView.swift; sourceTree = "<group>"; };
+		AC1011 /* TemplateListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateListView.swift; sourceTree = "<group>"; };
+		AC1012 /* TemplateCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateCaptureView.swift; sourceTree = "<group>"; };
+		AC1013 /* Permissions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Permissions.swift; sourceTree = "<group>"; };
+		AC1014 /* AutoClick.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AutoClick.entitlements; sourceTree = "<group>"; };
+		AC1015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC2000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC3000 = {
+			isa = PBXGroup;
+			children = (
+				AC3001 /* AutoClick */,
+				AC3005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC3001 /* AutoClick */ = {
+			isa = PBXGroup;
+			children = (
+				AC1001 /* AutoClickApp.swift */,
+				AC1014 /* AutoClick.entitlements */,
+				AC1015 /* Info.plist */,
+				AC3002 /* Models */,
+				AC3003 /* Services */,
+				AC3004 /* Views */,
+				AC3006 /* Utilities */,
+			);
+			path = AutoClick;
+			sourceTree = "<group>";
+		};
+		AC3002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AC1002 /* ButtonTemplate.swift */,
+				AC1003 /* MonitoringState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AC3003 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AC1004 /* ScreenCaptureService.swift */,
+				AC1005 /* ImageMatchingService.swift */,
+				AC1006 /* ClickService.swift */,
+				AC1007 /* MonitoringEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AC3004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AC1008 /* MenuBarView.swift */,
+				AC1009 /* MainWindow.swift */,
+				AC1010 /* AppSelectorView.swift */,
+				AC1011 /* TemplateListView.swift */,
+				AC1012 /* TemplateCaptureView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AC3005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC1000 /* AutoClick.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AC3006 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AC1013 /* Permissions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC4000 /* AutoClick */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC6000 /* Build configuration list for PBXNativeTarget "AutoClick" */;
+			buildPhases = (
+				AC5000 /* Sources */,
+				AC2000 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AutoClick;
+			productName = AutoClick;
+			productReference = AC1000 /* AutoClick.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC7000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AC4000 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AC6001 /* Build configuration list for PBXProject "AutoClick" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+			);
+			mainGroup = AC3000;
+			productRefGroup = AC3005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC4000 /* AutoClick */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC5000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC0001 /* AutoClickApp.swift in Sources */,
+				AC0002 /* ButtonTemplate.swift in Sources */,
+				AC0003 /* MonitoringState.swift in Sources */,
+				AC0004 /* ScreenCaptureService.swift in Sources */,
+				AC0005 /* ImageMatchingService.swift in Sources */,
+				AC0006 /* ClickService.swift in Sources */,
+				AC0007 /* MonitoringEngine.swift in Sources */,
+				AC0008 /* MenuBarView.swift in Sources */,
+				AC0009 /* MainWindow.swift in Sources */,
+				AC0010 /* AppSelectorView.swift in Sources */,
+				AC0011 /* TemplateListView.swift in Sources */,
+				AC0012 /* TemplateCaptureView.swift in Sources */,
+				AC0013 /* Permissions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AC8000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC8001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AC8002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AutoClick/AutoClick.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AutoClick/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AutoClick;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 AutoClick. All rights reserved.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.autoclick.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AC8003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AutoClick/AutoClick.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AutoClick/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AutoClick;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 AutoClick. All rights reserved.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.autoclick.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC6000 /* Build configuration list for PBXNativeTarget "AutoClick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC8002 /* Debug */,
+				AC8003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC6001 /* Build configuration list for PBXProject "AutoClick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC8000 /* Debug */,
+				AC8001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AC7000 /* Project object */;
+}
